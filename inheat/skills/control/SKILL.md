@@ -38,6 +38,7 @@ Keep the menu names Customize, Connectors and Connect exactly as written, becaus
 - Longer or older history (up to two years): `get_zone_graph_history` (room temperatures), `get_port_history` (energy and other graphed ports).
 - Switches, lights, sensors and meters wired to a controller: `get_ports` (current values), `get_port_value_history` (how a value changed); `search` also finds them by name or room.
 - Heat, cooling and water consumption of an apartment: `get_meter_readings`.
+- Meter consumption of a whole project or building (project-wide meter questions): `get_project_meter_readings`.
 - Meaning of an issue code: `explain_issue_codes`.
 - The projects the user can open, the first call when no project is named: `list_projects`.
 - The controllers of a project or building with their online state and issue counts: `list_controllers`.

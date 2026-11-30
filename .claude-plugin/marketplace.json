@@ -12,21 +12,21 @@
       "displayName": "UpHome Control",
       "source": "./uphome",
       "description": "UpHome Control for Claude: ask about the buildings, apartments and controllers you manage in UpHome Admin. Read-only. For UpHome customers in the European Union.",
-      "version": "0.4.8"
+      "version": "0.4.9"
     },
     {
       "name": "inheat-control",
       "displayName": "InHeat Control",
       "source": "./inheat",
       "description": "InHeat Control for Claude: ask about the buildings, apartments and controllers you manage in InHeat Admin. Read-only. For InHeat customers in the European Union.",
-      "version": "0.4.8"
+      "version": "0.4.9"
     },
     {
       "name": "chameleon-control",
       "displayName": "Chameleon Control",
       "source": "./chameleon",
       "description": "Chameleon Control for Claude: ask about the buildings, apartments and controllers you manage in Chameleon Admin. Read-only. For Chameleon customers in the European Union.",
-      "version": "0.4.8"
+      "version": "0.4.9"
     }
   ]
 }
