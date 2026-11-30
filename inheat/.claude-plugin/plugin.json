@@ -1,0 +1,18 @@
+{
+  "name": "inheat-control",
+  "displayName": "InHeat Control",
+  "version": "0.4.8",
+  "description": "InHeat Control for Claude: ask about the buildings, apartments and controllers you manage in InHeat Admin. Read-only. For InHeat customers in the European Union.",
+  "author": {
+    "name": "Chameleon Smart Home Nyrt."
+  },
+  "homepage": "https://inheat.hu",
+  "keywords": [
+    "buildings",
+    "heating",
+    "control",
+    "inheat"
+  ],
+  "license": "LicenseRef-Proprietary",
+  "icon": "./icon.png"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "inheat-control": {
+      "type": "http",
+      "url": "https://ai.inheat.hu/mcp/inheat"
+    }
+  }
+}

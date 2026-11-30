@@ -1,0 +1,18 @@
+{
+  "name": "chameleon-control",
+  "displayName": "Chameleon Control",
+  "version": "0.4.8",
+  "description": "Chameleon Control for Claude: ask about the buildings, apartments and controllers you manage in Chameleon Admin. Read-only. For Chameleon customers in the European Union.",
+  "author": {
+    "name": "Chameleon Smart Home Nyrt."
+  },
+  "homepage": "https://chameleon.sh",
+  "keywords": [
+    "buildings",
+    "heating",
+    "control",
+    "chameleon"
+  ],
+  "license": "LicenseRef-Proprietary",
+  "icon": "./icon.png"
+}

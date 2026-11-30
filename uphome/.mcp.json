@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uphome-control": {
+      "type": "http",
+      "url": "https://ai.up.homes/mcp/uphome"
+    }
+  }
+}

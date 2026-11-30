@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chameleon-control": {
+      "type": "http",
+      "url": "https://ai.chameleon-smarthome.com/mcp/chameleon"
+    }
+  }
+}
