@@ -7,7 +7,7 @@ description: How to answer questions about InHeat projects, buildings, apartment
 
 This plugin connects Claude to InHeat Control: read-only data about the buildings, apartments, controllers, heating zones and meters the user manages in InHeat Admin.
 
-**Before your first answer in a conversation, call `get_guidelines` once and follow the rules it returns for the whole conversation.** They come from the InHeat Control server and take precedence over this file.
+**Before your first answer in a conversation, call `get_guidelines` once.** It returns the InHeat Control answer rules: language, formats and how to present findings.
 
 ## If the connector is not connected yet
 

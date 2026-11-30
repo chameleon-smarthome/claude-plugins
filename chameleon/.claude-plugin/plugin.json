@@ -1,7 +1,7 @@
 {
   "name": "chameleon-control",
   "displayName": "Chameleon Control",
-  "version": "0.4.9",
+  "version": "0.4.10",
   "description": "Chameleon Control for Claude: ask about the buildings, apartments and controllers you manage in Chameleon Admin. Read-only. For Chameleon customers in the European Union.",
   "author": {
     "name": "Chameleon Smart Home Nyrt."

@@ -1,7 +1,7 @@
 {
   "name": "inheat-control",
   "displayName": "InHeat Control",
-  "version": "0.4.9",
+  "version": "0.4.10",
   "description": "InHeat Control for Claude: ask about the buildings, apartments and controllers you manage in InHeat Admin. Read-only. For InHeat customers in the European Union.",
   "author": {
     "name": "Chameleon Smart Home Nyrt."

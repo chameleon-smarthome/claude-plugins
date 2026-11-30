@@ -7,7 +7,7 @@ description: How to answer questions about Chameleon projects, buildings, apartm
 
 This plugin connects Claude to Chameleon Control: read-only data about the buildings, apartments, controllers, heating zones and meters the user manages in Chameleon Admin.
 
-**Before your first answer in a conversation, call `get_guidelines` once and follow the rules it returns for the whole conversation.** They come from the Chameleon Control server and take precedence over this file.
+**Before your first answer in a conversation, call `get_guidelines` once.** It returns the Chameleon Control answer rules: language, formats and how to present findings.
 
 ## If the connector is not connected yet
 
