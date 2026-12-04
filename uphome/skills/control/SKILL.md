@@ -7,11 +7,9 @@ description: How to answer questions about UpHome projects, buildings, apartment
 
 This plugin connects Claude to UpHome Control: read-only data about the buildings, apartments, controllers, heating zones and meters the user manages in UpHome Admin.
 
-**Before your first answer in a conversation, call `get_guidelines` once.** It returns the UpHome Control answer rules: language, formats and how to present findings.
-
 ## If the connector is not connected yet
 
-If `get_guidelines` and the other UpHome Control tools are not available in this conversation, the user has installed this plugin but has not connected the UpHome Control connector yet. Do not answer from guesses. In the user's language and in two or three short sentences, tell them how to connect it once:
+If the UpHome Control tools are not available in this conversation, the user has installed this plugin but has not connected the UpHome Control connector yet. Do not answer from guesses. In the user's language and in two or three short sentences, tell them how to connect it once:
 
 1. Open **Customize → Connectors** (https://claude.ai/customize/connectors).
 2. Choose **UpHome Control** (it can also be listed as uphome-control) and click **Connect**.

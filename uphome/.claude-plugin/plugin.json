@@ -1,7 +1,7 @@
 {
   "name": "uphome-control",
   "displayName": "UpHome Control",
-  "version": "0.4.10",
+  "version": "0.4.11",
   "description": "UpHome Control for Claude: ask about the buildings, apartments and controllers you manage in UpHome Admin. Read-only. For UpHome customers in the European Union.",
   "author": {
     "name": "Chameleon Smart Home Nyrt."
